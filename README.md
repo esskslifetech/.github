@@ -1,0 +1,32 @@
+# ESS KS Life Tech
+
+**Can you spot a quarter-second delay?** A clip can have equal audio and video durations and still sound wrong. In this two-second test, the screen flashes at 1.00 s and the tone arrives at 1.24 s. Play both clips, then check the timestamps.
+
+## Try the audio sync test
+
+Download [sync_test.py](demos/sync_test.py) into an empty directory. With Python 3 and FFmpeg on your path, run `python sync_test.py`. The script makes both clips locally. Start at low volume.
+
+| Generated clip | Measured audio delay | Within one frame at 25 fps? |
+| --- | ---: | --- |
+| late.mp4 | 240 ms | No |
+| fixed.mp4 | 0 ms | Yes |
+
+The script corrects a known constant offset and checks the decoded flash and tone. Gradual drift or clips without reference markers need a separate test.
+
+**For video teams** · A paid pilot can cover one reproducible export problem, a corrected example and a repeatable check for your next render. [Describe your workflow](https://github.com/esskslifetech/.github/issues/new?title=Video%20pilot&body=Editing%20or%20export%20tool%3A%20%0AWhat%20goes%20wrong%3A%20%0AWhat%20would%20count%20as%20fixed%3A%20%0A%0APublic%20issue.%20No%20personal%20details%20or%20private%20files.)
+
+## What does an unknown signal look like?
+
+[See the spectrogram](https://www.youtube.com/post/UgkxV9ErNUdB-k3mblt4t40y1S_nKMR-8ll4) · [Watch the 20-second overview](https://youtube.com/shorts/oDk8JPGvkWg)
+
+Three descending tones were mixed into six seconds of noise. [Jovian Pattern Engine](https://github.com/esskslifetech/jovian-pattern-engine) flagged all three and labeled each one **Unknown**. Detection and classification are separate steps. This synthetic example doesn't estimate accuracy on telescope data.
+
+To reproduce it, install the [tested JPE revision](https://github.com/esskslifetech/jovian-pattern-engine/tree/122c3182ace2e22e33c0b3980b1eca00a778cd93) dependencies, including NumPy, SoundFile and Matplotlib. Put the checkout's `python` folder on PYTHONPATH. Run [Jovian-test.py](demos/Jovian-test.py) in an empty folder with `python Jovian-test.py`. Look in `jovian-results` for the chart and CSV.
+
+**For astronomy clubs and educators** · A paid pilot can include setup, a labeled spectrogram and a CSV of candidate times for a sample recording. [Discuss a sample report](https://github.com/esskslifetech/.github/issues/new?title=Astronomy%20pilot&body=File%20format%3A%20%0ARecording%20length%3A%20%0AWhat%20you%20want%20to%20measure%3A%20%0A%0APublic%20issue.%20No%20personal%20details%20or%20private%20files.)
+
+## Sponsor a public demonstration
+
+A useful next experiment would test the same three tones at progressively higher noise levels, then publish missed detections and false positives alongside the code. [Propose a sponsored experiment](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20experiment&body=Question%20to%20test%3A%20%0AWho%20would%20use%20the%20result%3A%20%0ADesired%20public%20output%3A%20).
+
+**All inquiry links open public GitHub issues.** Share only a technical summary. Keep personal details, payment information and private media out of the issue. An inquiry carries no commitment.
