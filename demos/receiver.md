@@ -2,6 +2,8 @@
 
 A practical listening exercise from **ESS KS Life Tech** using [Jovian Pattern Engine](https://github.com/esskslifetech/jovian-pattern-engine).
 
+**[Download the interactive classroom lab](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Jovian-lab.html)** and open the saved HTML file in your browser. Move the slider to see which timestamps disappear. The exercise runs offline with embedded data and requires no Python installation. [Inspect the code](Jovian-lab.html).
+
 Open the [Radio JOVE multimedia library](https://radiojove.gsfc.nasa.gov/library/multimedia/) and choose the University of Florida Astronomy sequence of Jovian radio emissions. Start at low volume. Compare **02:00–02:06** with **04:00–04:06**. Which excerpt would you spend more time reviewing if you discarded every candidate under 200 milliseconds?
 
 ## What the timestamps show
