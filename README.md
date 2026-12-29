@@ -25,8 +25,23 @@ To reproduce it, install the [tested JPE revision](https://github.com/esskslifet
 
 **For astronomy clubs and educators** · A paid pilot can include setup, a labeled spectrogram and a CSV of candidate times for a sample recording. [Discuss a sample report](https://github.com/esskslifetech/.github/issues/new?title=Astronomy%20pilot&body=File%20format%3A%20%0ARecording%20length%3A%20%0AWhat%20you%20want%20to%20measure%3A%20%0A%0APublic%20issue.%20No%20personal%20details%20or%20private%20files.)
 
+## What happens when the tones disappear?
+
+Five six-second noise-only clips produced **843 candidate detections** in total, ranging from 67 to 261 per clip. This detector can flag noise. A candidate needs independent review before anyone interprets it as a signal.
+
+| Noise standard deviation | Candidates with tones | Tone windows hit | Extra candidates | Noise alone |
+| --- | ---: | ---: | ---: | ---: |
+| 0.003 | 15 | 15/15 | 0 | 843 |
+| 0.03 | 15 | 15/15 | 0 | 843 |
+| 0.1 | 26 | 15/15 | 11 | 843 |
+| 0.3 | 367 | 15/15 | 352 | 843 |
+
+Each row reuses the same five Gaussian noise seeds, scaled before mixing. JPE normalizes each file. A hit only requires a candidate midpoint inside a tone's 0.8-second window. Dense detections can hit every window by chance. Extra candidates include duplicates. These figures do not establish classification accuracy.
+
+[Run the test](demos/noise_test.py) in a fresh directory with the JPE setup above · [Inspect all 40 results](demos/noise-results.csv). Rechecked with Python 3.12, NumPy 2.2.6 and SciPy 1.14.0.
+
 ## Sponsor a public demonstration
 
-A useful next experiment would test the same three tones at progressively higher noise levels, then publish missed detections and false positives alongside the code. [Propose a sponsored experiment](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20experiment&body=Question%20to%20test%3A%20%0AWho%20would%20use%20the%20result%3A%20%0ADesired%20public%20output%3A%20).
+The next question is whether a stricter detector can reduce noise alerts while retaining the chirps on fresh recordings. [Propose a sponsored experiment](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20experiment&body=Question%20to%20test%3A%20%0AWho%20would%20use%20the%20result%3A%20%0ADesired%20public%20output%3A%20).
 
 **All inquiry links open public GitHub issues.** Share only a technical summary. Keep personal details, payment information and private media out of the issue. An inquiry carries no commitment.
