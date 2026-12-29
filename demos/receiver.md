@@ -2,9 +2,9 @@
 
 A practical listening exercise from **ESS KS Life Tech** using [Jovian Pattern Engine](https://github.com/esskslifetech/jovian-pattern-engine).
 
-**[Download the interactive classroom lab](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Jovian-lab.html)** and open the saved HTML file in your browser. Move the slider to see which timestamps disappear. The exercise runs offline with embedded data and requires no Python installation. [Inspect the code](Jovian-lab.html).
+**[Download the offline listening lab](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Jovian-player.html)** and open the saved HTML file in Chrome. Try the 200 ms button and watch the orange gaps. The chart works without audio or Python. [Inspect the player](Jovian-player.html) · [Chart-only version](Jovian-lab.html)
 
-Open the [Radio JOVE multimedia library](https://radiojove.gsfc.nasa.gov/library/multimedia/) and choose the University of Florida Astronomy sequence of Jovian radio emissions. Start at low volume. Compare **02:00–02:06** with **04:00–04:06**. Which excerpt would you spend more time reviewing if you discarded every candidate under 200 milliseconds?
+Open the [Radio JOVE multimedia library](https://radiojove.gsfc.nasa.gov/library/multimedia/) and choose the University of Florida Astronomy sequence of Jovian radio emissions. Save the original `ufsamples.mp3` and select it in the lab. The player checks the recording locally. Start at low volume. Select an excerpt and press **Play queue**. Switch between **All flags** and **Try 200 ms**, pressing play after each change. Compare **02:00–02:06** with **04:00–04:06**. Which excerpt would you spend more time reviewing if you discarded every candidate under 200 milliseconds?
 
 ## What the timestamps show
 
@@ -34,5 +34,9 @@ Coverage measures the duration of the union of the intervals. Actual review time
 4. Run [listen.py](listen.py) with `python listen.py` to merge the exported timestamps. This step uses only standard Python and also works with the published candidate CSV.
 
 Source audio courtesy of University of Florida Astronomy via NASA's Radio JOVE library. This independent exercise has no implied endorsement.
+
+## For teachers and radio clubs
+
+Want a version for your class? [Propose a sponsored classroom exercise](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20classroom%20exercise&body=Public%20inquiry.%20Leave%20out%20private%20files%20and%20contact%20details.%0A%0AWho%20will%20use%20this%20lesson%3F%0A%0AWhat%20should%20learners%20discover%3F%0A%0AWhat%20public%20or%20synthetic%20recording%20could%20we%20use%3F%0A%0AWhat%20should%20the%20exercise%20include%3F%0A) with a learning goal and a public or synthetic recording. For example, ask for a ten-minute activity where students test whether a filter hides brief signals, with a worksheet and answer key. GitHub issues are public. Leave out student information, private files and contact details.
 
 [More experiments and project inquiries](../README.md)
