@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stationery sales | ESS KS Life Tech</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui;color:#112f40;background:#eff3f5;margin:0;font-variant-numeric:tabular-nums}main{width:min(94%,780px);margin:4vh auto}header,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font-size:13px;font-weight:700;letter-spacing:.08em;margin-bottom:22px}small{font-size:13px;color:#526779}article{background:white;border:1px solid #d6dfe3;border-radius:16px;overflow:hidden}section{background:#102f43;color:white;padding:24px 5%}h1{font-size:18px;margin:0;font-weight:500}strong{display:block;font-size:clamp(32px,6vw,50px);letter-spacing:-.04em}#delta{color:#90efd0}table{width:90%;margin:18px auto;border-collapse:collapse}th,td{padding:14px 0;text-align:right;border-bottom:1px solid #dee8ee}th:first-child{text-align:left}thead{font-size:13px;color:#526779}input{width:6em;padding:7px;border:1px solid #91a8b0;border-radius:6px;text-align:right;font:inherit}input:invalid{border-color:#bd3942}i{display:block;margin-top:5px;height:5px;background:#00856c;border-radius:4px}button,a{font:inherit;font-weight:600;cursor:pointer;color:#006b58;background:none;border:0;padding:8px 0}button.primary,a{background:#006b58;color:white;border-radius:8px;text-decoration:none;padding:10px 15px}button:disabled{opacity:.45;cursor:default}.actions{padding:0 5% 22px}footer{margin:22px 0}p{margin:0 0 16px}span.print{display:none}
+@media(max-width:550px){body{font-size:14px}table{width:95%;font-size:13px}input{width:4.5em;padding:7px 2px}thead{font-size:12px}td:last-child{width:32%}header{gap:4px}}
+@page{margin:15mm}@media print{body,section{background:white;color:#102f43}main{width:100%}main>small,footer,.actions,input,p,#delta{display:none}span.print{display:inline}section{border-bottom:1px solid #ddd}article{border-radius:0}i{print-color-adjust:exact}}
+</style>
+<main>
+<header>ESS KS LIFE TECH <small>FICTIONAL SALES / USD</small></header>
+<p>Change planner sales from 45 to 50. How much does the weekly total rise?</p>
+<article>
+<section aria-live="polite"><h1>Stationery shop · Weekly revenue</h1><strong id="total"></strong><div id="delta"></div></section>
+<table aria-label="Weekly product sales"><thead><tr><th>Product</th><th>Price</th><th>Units</th><th>Revenue</th></tr></thead><tbody></tbody></table>
+<div class="actions"><button id="reset">Reset sample</button><button class="primary" id="save">Print or save PDF</button></div>
+</article>
+<footer><div><b>Need this from your spreadsheet?</b><br><small>Send fictional rows and your desired output on Fiverr.</small></div><a href="https://www.fiverr.com/ks123_/automate-repetitive-file-and-spreadsheet-tasks-with-python">Ask about automation ↗</a></footer>
+<small>Runs locally. Only the Fiverr link opens another site. The account is guardian-managed.</small>
+</main>
+<script>
+const products=[['Notebook',80,9],['Pencil',200,2],['Planner',45,20],['Marker',65,4]];
+const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});
+const el=s=>document.querySelector(s);
+const rows=products.map(([name,units,price])=>{
+ const tr=el('tbody').insertRow();
+ tr.innerHTML='<th scope="row">'+name+'<i></i></th><td>'+money(price)+'</td><td><input required type="number" min="0" max="9999" step="1" aria-label="'+name+' units" value="'+units+'"><span class="print"></span></td><td></td>';
+ return tr;
+});
+function render(){
+ const values=rows.map((tr,j)=>{
+ const box=tr.querySelector('input');
+ const amount=box.validity.valid?box.valueAsNumber*products[j][2]:NaN;
+ tr.cells[3].textContent=Number.isFinite(amount)?money(amount):'—';
+ tr.querySelector('span').textContent=box.value;
+ return amount;
+ });
+ const sum=values.reduce((a,b)=>a+b,0),valid=Number.isFinite(sum);
+ rows.forEach((tr,i)=>tr.querySelector('i').style.width=(valid?100*values[i]/Math.max(1,...values):0)+'%');
+ el('#total').textContent=valid?money(sum):'Check units';
+ el('#delta').textContent=valid?(sum===2280?'Matches the sample total':money(Math.abs(sum-2280))+(sum>2280?' above':' below')+' the sample total'):'Enter whole units from 0 to 9,999.';
+ el('#save').disabled=!valid;
+}
+document.addEventListener('input',render);
+el('#reset').onclick=()=>{rows.forEach((tr,i)=>tr.querySelector('input').value=products[i][1]);render()};
+el('#save').onclick=()=>window.print();
+render();
+</script></html>
