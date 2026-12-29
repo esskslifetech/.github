@@ -54,6 +54,10 @@ On ten fresh six-second noise clips, discarding candidates shorter than 200 ms c
 
 Seeds 100 through 109 generate ten new noise tracks, reused at each scale. Each file is analyzed once, then the duration rule is applied to the output. The rule favors our long synthetic sweeps and could discard short real bursts. It is an experiment only. The default engine is unchanged.
 
+## How much audio would you actually review?
+
+[Try the Radio JOVE listening exercise](demos/receiver.md). On eight excerpts from a University of Florida sample sequence, filtering out 402 candidates reduced the total audio covered by just 1.96 seconds. Explore the overlapping timestamps and build a listening queue with standard Python.
+
 ## Sponsor a public demonstration
 
 Could a detector distinguish short bursts from interference in labeled receiver audio? A club or lab could help test this with a recording cleared for publication. [Propose a sponsored experiment](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20experiment&body=Question%20to%20test%3A%20%0AWho%20would%20use%20the%20result%3A%20%0ADesired%20public%20output%3A%20).
