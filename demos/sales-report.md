@@ -10,6 +10,8 @@ A stationery shop sold 200 pencils and just 45 planners. The planners brought in
 | Marker | 65 | $4 | $260 |
 | **Total** | **390** | | **$2,280** |
 
+![One-page PDF showing fictional sales of $2,280, with planners leading at $900](report-preview.png)
+
 ## Make the report locally
 
 Save [sales_demo.py](sales_demo.py) using GitHub's Download raw file button. In a fresh folder with Python 3.12, run these commands.
