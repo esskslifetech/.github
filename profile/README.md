@@ -2,6 +2,21 @@
 
 Open-source scientific and developer tooling, built by **Kanishk Soni** — a 16-year-old self-taught developer from Jaipur, India.
 
+[Try the offline radio lab](https://github.com/esskslifetech/.github/blob/main/demos/receiver.md) · [Check audio sync](https://github.com/esskslifetech/.github#try-the-audio-sync-test) · [Propose a sponsored experiment](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20experiment&body=Question%20to%20test%3A%20%0AWho%20would%20use%20the%20result%3A%20%0ADesired%20public%20output%3A%20)
+
+GitHub proposals are public. Include only the question and desired output. Keep personal details and private files out of issues.
+
+## Hire ESS KS Life Tech
+
+Watch the examples and message the guardian-owned Fiverr account before ordering. Use a non-sensitive sample. Keep files, messages and payments on Fiverr.
+
+| Service | Basic package |
+| --- | --- |
+| [Fix audio sync](https://www.fiverr.com/ks123_/fix-a-constant-audio-delay-in-your-short-mp4-video) | One MP4 up to 60 seconds with a constant offset of up to one second |
+| [Turn a clip into a pencil sketch](https://www.fiverr.com/ks123_/turn-your-short-video-into-a-pencil-sketch-animation) | Up to 15 seconds, with the original audio |
+| [Add styled English captions](https://www.fiverr.com/ks123_/burn-styled-english-captions-into-your-video-from-an-srt-file) | Up to 60 seconds from your timed SRT |
+| [Automate a file or spreadsheet task](https://www.fiverr.com/ks123_/automate-repetitive-file-and-spreadsheet-tasks-with-python) | One action on one file type, with Python source and instructions |
+
 ## Projects
 
 | Project | What it does |
@@ -14,15 +29,9 @@ Open-source scientific and developer tooling, built by **Kanishk Soni** — a 16
 | [ATLAS](https://github.com/esskslifetech/ATLAS-Healthcare-AI-Safety-Infrastructure) | Safety infrastructure for clinical AI triage: consent management, audit trails, FHIR integration |
 | [aiuxfrontendstudio](https://github.com/esskslifetech/aiuxfrontendstudio) | Production-ready React 19 + TypeScript SPA template for AI conversational UX |
 
-## Support this work
+## Sponsor a public experiment
 
-All of these tools are free and open source. If you or your company find them useful, you can sponsor development — sponsorships fund the hardware and servers that keep these projects alive, and every sponsor is credited below and in project READMEs. I post transparent updates showing exactly what sponsor funds were used for.
-
-**[Become a sponsor →](https://github.com/sponsors/esskslifetech)**
-
-## Sponsors
-
-*Your name or logo could be here — thank you to everyone who supports open-source scientific tooling.*
+Could your radio club supply a cleared recording with known event times? [See the test results](https://github.com/esskslifetech/.github#how-much-audio-would-you-actually-review) and [propose a sponsored experiment](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20experiment&body=Question%20to%20test%3A%20%0AWho%20would%20use%20the%20result%3A%20%0ADesired%20public%20output%3A%20). We can discuss a reproducible test, a chart and a public report before agreeing on scope.
 
 ## Contact
 
