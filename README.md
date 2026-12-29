@@ -1,6 +1,23 @@
 # ESS KS Life Tech
 
-**Can you spot a quarter-second delay?** A clip can have equal audio and video durations and still sound wrong. In this two-second test, the screen flashes at 1.00 s and the tone arrives at 1.24 s. Play both clips, then check the timestamps.
+[Try the offline radio lab](https://github.com/esskslifetech/.github/blob/main/demos/receiver.md) · [Check audio sync](https://github.com/esskslifetech/.github#try-the-audio-sync-test) · [Propose a sponsored experiment](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20experiment&body=Question%20to%20test%3A%20%0AWho%20would%20use%20the%20result%3A%20%0ADesired%20public%20output%3A%20)
+
+GitHub proposals are public. Include only the question and desired output. Keep personal details and private files out of issues.
+
+## Hire ESS KS Life Tech
+
+Watch the examples and message the guardian-owned Fiverr account before ordering. Use a non-sensitive sample. Keep files, messages and payments on Fiverr.
+
+| Service | Basic package |
+| --- | --- |
+| [Fix audio sync](https://www.fiverr.com/ks123_/fix-a-constant-audio-delay-in-your-short-mp4-video) | One MP4 up to 60 seconds with a constant offset of up to one second |
+| [Turn a clip into a pencil sketch](https://www.fiverr.com/ks123_/turn-your-short-video-into-a-pencil-sketch-animation) | Up to 15 seconds, with the original audio |
+| [Add styled English captions](https://www.fiverr.com/ks123_/burn-styled-english-captions-into-your-video-from-an-srt-file) | Up to 60 seconds from your timed SRT |
+| [Automate a file or spreadsheet task](https://www.fiverr.com/ks123_/automate-repetitive-file-and-spreadsheet-tasks-with-python) | One action on one file type, with Python source and instructions |
+
+## Can you spot a quarter-second delay?
+
+A clip can have equal audio and video durations and still sound wrong. In this two-second test, the screen flashes at 1.00 s and the tone arrives at 1.24 s. Play both clips, then check the timestamps.
 
 ## Try the audio sync test
 
@@ -62,4 +79,4 @@ Seeds 100 through 109 generate ten new noise tracks, reused at each scale. Each 
 
 Could a detector distinguish short bursts from interference in labeled receiver audio? A club or lab could help test this with a recording cleared for publication. [Propose a sponsored experiment](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20experiment&body=Question%20to%20test%3A%20%0AWho%20would%20use%20the%20result%3A%20%0ADesired%20public%20output%3A%20).
 
-**All inquiry links open public GitHub issues.** Share only a technical summary. Keep personal details, payment information and private media out of the issue. An inquiry carries no commitment.
+**GitHub project inquiries open public issues.** Share only a technical summary. Keep personal details, payment information and private media out of the issue. An inquiry carries no commitment.
