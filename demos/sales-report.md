@@ -1,6 +1,6 @@
 # Which product earned the most?
 
-**[Download the offline sales calculator](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Stationery.html)** and open the saved HTML file in Chrome. Change Planner units from 45 to 50 and watch the total rise from $2,280 to $2,380. Choose **Print or save PDF** to keep a copy. The calculator runs locally without Python. [Inspect the HTML](Stationery.html)
+Right-click **[the offline sales calculator](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Stationery.html)** and choose **Save link as**. Name the file `Stationery.html` and open it in Chrome. Change Planner units from 45 to 50 and watch the total rise from $2,280 to $2,380. Choose **Print or save PDF** to keep a copy. The calculator runs locally without Python. [Inspect the HTML](Stationery.html)
 
 A stationery shop sold 200 pencils and just 45 planners. The planners brought in **$900**. That's $500 more than the pencils. This free example turns a fictional Excel sheet into a one-page PDF with revenue bars for each product.
 
