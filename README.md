@@ -40,8 +40,22 @@ Each row reuses the same five Gaussian noise seeds, scaled before mixing. JPE no
 
 [Run the test](demos/noise_test.py) in a fresh directory with the JPE setup above · [Inspect all 40 results](demos/noise-results.csv). Rechecked with Python 3.12, NumPy 2.2.6 and SciPy 1.14.0.
 
+## Can 200 milliseconds tame the noise?
+
+On ten fresh six-second noise clips, discarding candidates shorter than 200 ms cut the count from **1,403 to 409**. That still leaves nearly seven candidates per second. The filter also missed a tone window in the loudest noise.
+
+| Noise standard deviation | Noise alone, before → after | Extra candidates with tones, before → after | Tone windows hit, before → after |
+| --- | ---: | ---: | ---: |
+| 0.03 | 1,403 → 409 | 0 → 0 | 30 → 30 |
+| 0.1 | 1,403 → 409 | 28 → 0 | 30 → 30 |
+| 0.3 | 1,403 → 409 | 755 → 144 | 30 → 29 |
+
+[Run duration_test.py](demos/duration_test.py) with the same setup as above · [Check the paired results](demos/duration-results.csv)
+
+Seeds 100 through 109 generate ten new noise tracks, reused at each scale. Each file is analyzed once, then the duration rule is applied to the output. The rule favors our long synthetic sweeps and could discard short real bursts. It is an experiment only. The default engine is unchanged.
+
 ## Sponsor a public demonstration
 
-The next question is whether a stricter detector can reduce noise alerts while retaining the chirps on fresh recordings. [Propose a sponsored experiment](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20experiment&body=Question%20to%20test%3A%20%0AWho%20would%20use%20the%20result%3A%20%0ADesired%20public%20output%3A%20).
+Could a detector distinguish short bursts from interference in labeled receiver audio? A club or lab could help test this with a recording cleared for publication. [Propose a sponsored experiment](https://github.com/esskslifetech/.github/issues/new?title=Sponsored%20experiment&body=Question%20to%20test%3A%20%0AWho%20would%20use%20the%20result%3A%20%0ADesired%20public%20output%3A%20).
 
 **All inquiry links open public GitHub issues.** Share only a technical summary. Keep personal details, payment information and private media out of the issue. An inquiry carries no commitment.
