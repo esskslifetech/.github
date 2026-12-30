@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Export check • ESS KS Life Tech</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f6;color:#102e37;font:16px/1.5 "Segoe UI",sans-serif}
+main,header{width:min(980px,92%);margin:auto}header,.row,footer,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{padding:22px 0;border-bottom:1px solid #cad8da}header b{font-size:18px;letter-spacing:-.4px}header b:before{content:"";display:inline-block;width:12px;height:15px;background:#008371;box-shadow:5px -5px #96e5ca;margin-right:13px;vertical-align:middle}
+small,.label{font-size:12px;letter-spacing:1.4px;font-weight:700;text-transform:uppercase;color:#41656d}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.06;letter-spacing:-1.5px;margin:26px 0 8px}p{margin:6px 0 16px;color:#425f67}
+nav{justify-content:flex-start;gap:7px;margin:23px 0 16px}button,a{font:600 14px "Segoe UI",sans-serif;cursor:pointer;padding:10px 14px;border:1px solid #b6c9ca;border-radius:7px;text-decoration:none;background:white;color:#123e46}
+button[aria-pressed=true],button:hover{background:#163c47;color:white;border-color:#163c47}a{color:#10343b;background:#a1f4d9;white-space:nowrap;border:none}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+article,section,details{border-radius:12px;border:1px solid #d6e2e1;background:white;padding:17px 20px}
+article strong{display:block;font:700 clamp(18px,3vw,27px) "Segoe UI",sans-serif;margin:5px 0;color:#006550;overflow-wrap:anywhere}
+article em{font-style:normal;font-size:14px;color:#47636e}article.warn{background:#fff2df;border-color:#f0d09b}article.warn strong{color:#a44215}
+section,details,footer{margin:14px 0}h2{font-size:19px;margin:0}#note{font-size:14px;margin-bottom:12px}
+.scroll{overflow:auto;max-height:320px}table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+td,th{padding:10px 8px;border-top:1px solid #e0e8ea;font-size:14px}th{font-weight:600;color:#536e75}td:first-child{font:600 14px Consolas,monospace;overflow-wrap:anywhere}td:last-child{color:#984419;font-weight:600}
+summary{cursor:pointer;font-weight:600}details p{font-size:14px;margin:10px 0}.inputs{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font-weight:600;font-size:14px}
+textarea{width:100%;margin-top:5px;background:#f6f9f9;border:1px solid #bbccce;border-radius:6px;resize:vertical;padding:12px;font:15px/1.5 Consolas,monospace;color:inherit}
+footer{background:#12343f;color:white;padding:21px;border-radius:12px;margin-bottom:30px}footer p{color:#cddfe2;max-width:610px;font-size:14px;margin:4px 0}footer a:hover{background:white}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #398fff;outline-offset:3px}
+@media(max-width:680px){.stats,.inputs{grid-template-columns:1fr}article{display:grid;grid-template-columns:40% 60%;align-items:center;padding:10px 14px}article strong{margin:0}article em{grid-column:2}nav{gap:5px}button{font-size:13px;padding:10px}section,details{padding:13px}td,th{padding:8px 4px;font-size:13px}header{padding:14px 0}h1{margin-top:20px}}
+@media print{nav,details,footer{display:none}.scroll{max-height:none;overflow:visible}}
+</style></head>
+<body><header><b>ESS KS Life Tech</b><small>Spreadsheet automation</small></header>
+<main><h1>Does every invoice match?</h1>
+<p>A missing ₹500 invoice and a duplicate ₹500 invoice leave the total unchanged. Compare the IDs to see what happened.</p>
+<nav aria-label="Fictional examples"><button>Missing &amp; duplicate</button><button>Swapped amounts</button><button>Corrected export</button></nav>
+<div aria-live="polite">
+<div class="stats">
+<article><div class="label">Row count</div><strong></strong><em></em></article>
+<article><div class="label">Total value</div><strong></strong><em></em></article>
+<article><div class="label">Invoice IDs</div><strong></strong><em></em></article>
+</div>
+<section><div class="row"><h2 id="title"></h2><small>Source → Export</small></div><p id="note"></p>
+<div class="scroll"><table><thead><tr><th>Invoice</th><th>Source</th><th>Export</th><th>Finding</th></tr></thead><tbody></tbody></table></div></section>
+</div>
+<details><summary>Inspect or edit the sample CSV files</summary>
+<p>Use fictional data. Enter one row per invoice, up to 500 per side. Use unique, case-sensitive source IDs and nonnegative rupee amounts with at most two decimal places. Omit quotes, currency symbols and thousands separators. Changes update immediately in this browser.</p>
+<div class="inputs"><label>Source<textarea rows="6" maxlength="40000" spellcheck="false" autocomplete="off"></textarea></label><label>Export<textarea rows="6" maxlength="40000" spellcheck="false" autocomplete="off"></textarea></label></div>
+</details>
+<footer><div><h2>Need this check on a recurring report?</h2><p>Share fictional column names, the row count and the result you need in Fiverr chat. We’ll confirm the scope and price before you order a custom Python tool.</p></div>
+<a href="https://www.fiverr.com/ks123_/automate-repetitive-file-and-spreadsheet-tasks-with-python" target="_blank" rel="noreferrer noopener">View service on Fiverr ↗</a></footer>
+</main>
+<script>
+'use strict';
+const base='InvoiceID,Amount\nINV-101,875.50\nINV-102,500\nINV-103,500\nINV-104,124.50';
+const examples=[base.replace('INV-102','INV-103'),base.replace('875.50','124.50').replace('104,124.50','104,875.50'),[base.split('\n')[0],...base.split('\n').slice(1).reverse()].join('\n')];
+const money=v=>'₹'+(v/100).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+function parse(src,side){
+ const lines=src.trim().split(/\r?\n/);
+ if(lines.shift().replace(/\s/g,'')!=='InvoiceID,Amount')throw Error(side+' needs the header InvoiceID,Amount.');
+ if(lines.length>500||(!lines.length&&side==='Source'))throw Error(side+' needs '+(side==='Source'?'1':'0')+' to 500 invoice rows.');
+ const ids=new Map();let total=0;
+ lines.forEach((line,i)=>{
+  const cells=line.split(',').map(x=>x.trim()),[id,amount]=cells;
+  if(cells.length!==2||!/^[-a-zA-Z0-9_.]{1,32}$/.test(id)||!/^\d{1,9}(\.\d{1,2})?$/.test(amount))throw Error(side+' line '+(i+2)+' needs an ID and a valid amount under ₹1 billion.');
+  if(side==='Source'&&ids.has(id))throw Error('Source line '+(i+2)+' repeats '+id+'. Check the source IDs first.');
+  const [whole,part='']=amount.split('.'),value=Number(whole)*100+Number(part.padEnd(2,'0'));
+  if(!ids.has(id))ids.set(id,[]);
+  ids.get(id).push(value);total+=value;
+ });return {ids,total,n:lines.length};
+}
+function compare(a,b){
+ const list=[];
+ for(const id of new Set([...a.ids.keys(),...b.ids.keys()])){
+  const x=a.ids.get(id)||[],y=b.ids.get(id)||[],issues=[];
+  if(!x.length)issues.push('Unexpected');
+  if(!y.length)issues.push('Missing');
+  if(y.length>1)issues.push('Duplicate ×'+y.length);
+  if(x.length&&y.some(v=>v!==x[0]))issues.push('Amount changed');
+  if(issues.length)list.push([id,x.map(money).join(', ')||'—',y.map(money).join(', ')||'—',issues.join(' · ')]);
+ }return list;
+}
+const all=q=>[...document.querySelectorAll(q)],one=q=>document.querySelector(q);
+const boxes=all('textarea'),buttons=all('button'),cards=all('article');
+function card(i,value,detail,bad){
+ const el=cards[i];el.classList.toggle('warn',bad);el.querySelector('strong').textContent=value;el.querySelector('em').textContent=detail;
+}
+function refresh(index){
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(index===i)));
+ const body=one('tbody');body.replaceChildren();one('table').hidden=true;
+ try{
+  const a=parse(boxes[0].value,'Source'),b=parse(boxes[1].value,'Export'),diff=compare(a,b);
+  card(0,a.n===b.n?a.n+' each':a.n+' → '+b.n,a.n===b.n?'Counts match':'Counts differ',a.n!==b.n);
+  card(1,money(b.total),a.total===b.total?'Totals match':'Source '+money(a.total),a.total!==b.total);
+  card(2,diff.length?diff.length+' to review':'All match',a.ids.size+' source IDs',!!diff.length);
+  one('#title').textContent=diff.length?'Invoices to review':'All invoices match';
+  one('#note').textContent=diff.length?(a.total===b.total&&a.n===b.n?'Both summary checks passed. The individual records still differ.':'Each affected ID appears once below.'):'Every source ID appears once with the expected amount. Row order can change safely.';
+  one('table').hidden=!diff.length;
+  for(const row of diff){const tr=body.insertRow();for(const cell of row)tr.insertCell().textContent=cell}
+ }catch(e){cards.forEach((_,i)=>card(i,'—','Check input',true));one('#title').textContent='Check the sample data';one('#note').textContent=e.message}
+}
+function show(i){boxes[0].value=base;boxes[1].value=examples[i];refresh(i)}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));boxes.forEach(b=>b.oninput=()=>refresh(-1));show(0);
+</script></body></html>
