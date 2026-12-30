@@ -1,5 +1,9 @@
 # Which product earned the most?
 
+**[Download the Excel workbook](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Weekly-sales.xlsx)**. In **Inputs**, change Planner units in B4 from 45 to 50. Open **Report** to see weekly revenue rise from $2,280 to $2,380 and print that sheet. The workbook uses fictional data and needs no macros or Python.
+
+### Try it in a browser
+
 Right-click **[the offline sales calculator](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Stationery.html)** and choose **Save link as**. Name the file `Stationery.html` and open it in Chrome. Change Planner units from 45 to 50 and watch the total rise from $2,280 to $2,380. Choose **Print or save PDF** to keep a copy. The calculator runs locally without Python. [Inspect the HTML](Stationery.html)
 
 A stationery shop sold 200 pencils and just 45 planners. The planners brought in **$900**. That's $500 more than the pencils. This free example turns a fictional Excel sheet into a one-page PDF with revenue bars for each product.

@@ -15,7 +15,7 @@ Watch the examples and message the guardian-owned Fiverr account before ordering
 | [Fix audio sync](https://www.fiverr.com/ks123_/fix-a-constant-audio-delay-in-your-short-mp4-video) | One MP4 up to 60 seconds with a constant offset of up to one second |
 | [Turn a clip into a pencil sketch](https://www.fiverr.com/ks123_/turn-your-short-video-into-a-pencil-sketch-animation) | Up to 15 seconds, with the original audio |
 | [Add styled English captions](https://www.fiverr.com/ks123_/burn-styled-english-captions-into-your-video-from-an-srt-file) | Up to 60 seconds from your timed SRT |
-| [Automate a file or spreadsheet task](https://www.fiverr.com/ks123_/automate-repetitive-file-and-spreadsheet-tasks-with-python) | One action on one file type, with Python source and instructions. [Offline calculator](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Stationery.html) (right-click and save as `Stationery.html`) · [See the Excel-to-PDF report](https://github.com/esskslifetech/.github/blob/main/demos/sales-report.md) |
+| [Automate a file or spreadsheet task](https://www.fiverr.com/ks123_/automate-repetitive-file-and-spreadsheet-tasks-with-python) | One action on one file type, with Python source and instructions. [Download Excel workbook](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Weekly-sales.xlsx) · [Offline calculator](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Stationery.html) (right-click and save as `Stationery.html`) · [See the Excel-to-PDF report](https://github.com/esskslifetech/.github/blob/main/demos/sales-report.md) |
 
 ## Projects
 
