@@ -15,6 +15,14 @@ Watch the examples and message the guardian-owned Fiverr account before ordering
 | [Add styled English captions](https://www.fiverr.com/ks123_/burn-styled-english-captions-into-your-video-from-an-srt-file) | Up to 60 seconds from your timed SRT |
 | [Automate a file or spreadsheet task](https://www.fiverr.com/ks123_/automate-repetitive-file-and-spreadsheet-tasks-with-python) | One action on one file type, with Python source and instructions. [Download Excel workbook](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Weekly-sales.xlsx) · [Offline calculator](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Stationery.html) (right-click and save as `Stationery.html`) · [Try the Excel-to-PDF sales demo](demos/sales-report.md) |
 
+## Can the total match while an invoice is missing?
+
+Both fictional files have four rows and total ₹2,000. One ₹500 invoice is missing and another appears twice. The checker compares invoice IDs and amounts to show which rows need attention.
+
+[Download the offline invoice checker](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Export-check.html) (right-click and save as `Export-check.html`) · [Inspect the source](https://github.com/esskslifetech/.github/blob/main/demos/Export-check.html)
+
+Open the saved file in a browser. Try **Swapped amounts** and **Corrected export**, or edit the fictional rows. The comparison runs on your device.
+
 ## Can you spot a quarter-second delay?
 
 A clip can have equal audio and video durations and still sound wrong. In this two-second test, the screen flashes at 1.00 s and the tone arrives at 1.24 s. Play both clips, then check the timestamps.
