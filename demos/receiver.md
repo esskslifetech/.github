@@ -2,6 +2,8 @@
 
 A practical listening exercise from **ESS KS Life Tech** using [Jovian Pattern Engine](https://github.com/esskslifetech/jovian-pattern-engine).
 
+**[Open the interactive listening lab](https://jovian-listening-lab.ess-ks-life-7436.chatgpt.site)** and try the 200 ms cutoff. The chart runs in your browser without a download. Select the original recording locally for playback.
+
 **[Download the offline listening lab](https://github.com/esskslifetech/.github/raw/refs/heads/main/demos/Jovian-player.html)** and open the saved HTML file in Chrome. Try the 200 ms button and watch the orange gaps. The chart works without audio or Python. [Inspect the player](Jovian-player.html) · [Chart-only version](Jovian-lab.html)
 
 Open the [Radio JOVE multimedia library](https://radiojove.gsfc.nasa.gov/library/multimedia/) and choose the University of Florida Astronomy sequence of Jovian radio emissions. Save the original `ufsamples.mp3` and select it in the lab. The player checks the recording locally. Start at low volume. Select an excerpt and press **Play queue**. Switch between **All flags** and **Try 200 ms**, pressing play after each change. Compare **02:00–02:06** with **04:00–04:06**. Which excerpt would you spend more time reviewing if you discarded every candidate under 200 milliseconds?
